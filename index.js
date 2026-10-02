@@ -8,9 +8,9 @@ const app = express();//antes de imports
 
 
 // Conectar la base de datos
-db.authenticate()
-    .then( () => console.log('Base de datos conectada') )
-    .catch( error => console.log(error));
+db.query('SELECT 1')
+    .then(() => console.log('Base de datos conectada'))
+    .catch(error => console.log(error));
 
 //definir puerto
 const port = process.env.PORT || 4000;//variables de entorno
